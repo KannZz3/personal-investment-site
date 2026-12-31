@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "sync_time": "2026-12-31 08:41:22",
+    "sync_time": "2026-12-31 08:59:41",
     "version": "6.1",
     "description": "Full market TqSdk OI screen | K-line data (TqSdk Only Optimized)",
     "historyYears": 35,
@@ -17,374 +17,374 @@
         "code": "AU",
         "name": "沪金",
         "exchange": "SHFE",
-        "currentOI": 140683,
+        "currentOI": 141247,
         "historicalMaxOI": 304793,
         "historicalMaxDate": "2019-08-29",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.4615689992880414,
+        "oiRatio": 0.4634194354857231,
         "alert": "normal"
       },
       "AG": {
         "code": "AG",
         "name": "沪银",
         "exchange": "SHFE",
-        "currentOI": 232735,
+        "currentOI": 233626,
         "historicalMaxOI": 711182,
         "historicalMaxDate": "2019-08-29",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.32725097091883654,
+        "oiRatio": 0.3285038147759645,
         "alert": "normal"
       },
       "CU": {
         "code": "CU",
         "name": "沪铜",
         "exchange": "SHFE",
-        "currentOI": 178446,
+        "currentOI": 178542,
         "historicalMaxOI": 293384,
         "historicalMaxDate": "2025-10-27",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.6082335778365555,
+        "oiRatio": 0.608560794044665,
         "alert": "normal"
       },
       "AL": {
         "code": "AL",
         "name": "沪铝",
         "exchange": "SHFE",
-        "currentOI": 250428,
+        "currentOI": 251143,
         "historicalMaxOI": 446659,
         "historicalMaxDate": "2025-11-13",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.5606693249212487,
+        "oiRatio": 0.5622700986658726,
         "alert": "normal"
       },
       "ZN": {
         "code": "ZN",
         "name": "沪锌",
         "exchange": "SHFE",
-        "currentOI": 101636,
+        "currentOI": 101688,
         "historicalMaxOI": 189286,
         "historicalMaxDate": "2017-04-19",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.5369440951787242,
+        "oiRatio": 0.5372188117451898,
         "alert": "normal"
       },
       "PB": {
         "code": "PB",
         "name": "沪铅",
         "exchange": "SHFE",
-        "currentOI": 56855,
+        "currentOI": 56664,
         "historicalMaxOI": 137369,
         "historicalMaxDate": "2024-06-19",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.4138852288362003,
+        "oiRatio": 0.4124948132402507,
         "alert": "normal"
       },
       "NI": {
         "code": "NI",
         "name": "沪镍",
         "exchange": "SHFE",
-        "currentOI": 161836,
+        "currentOI": 161917,
         "historicalMaxOI": 358806,
         "historicalMaxDate": "2017-01-25",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.45104039508815347,
+        "oiRatio": 0.45126614382145225,
         "alert": "normal"
       },
       "SN": {
         "code": "SN",
         "name": "沪锡",
         "exchange": "SHFE",
-        "currentOI": 54605,
+        "currentOI": 55273,
         "historicalMaxOI": 77521,
         "historicalMaxDate": "2023-03-13",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.7043897782536345,
+        "oiRatio": 0.7130067981579185,
         "alert": "normal"
       },
       "RB": {
         "code": "RB",
         "name": "螺纹钢",
         "exchange": "SHFE",
-        "currentOI": 1926304,
+        "currentOI": 1926300,
         "historicalMaxOI": 2441388,
         "historicalMaxDate": "2025-05-28",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.7890200164824273,
+        "oiRatio": 0.7890183780701797,
         "alert": "normal"
       },
       "HC": {
         "code": "HC",
         "name": "热轧板",
         "exchange": "SHFE",
-        "currentOI": 1905918,
+        "currentOI": 1904602,
         "historicalMaxOI": 2107115,
         "historicalMaxDate": "2026-05-11",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.9045154156275287,
+        "oiRatio": 0.9038908649978763,
         "alert": "near_high"
       },
       "SS": {
         "code": "SS",
         "name": "不锈钢",
         "exchange": "SHFE",
-        "currentOI": 89809,
+        "currentOI": 88730,
         "historicalMaxOI": 201245,
         "historicalMaxDate": "2025-10-16",
         "dataStart": "2019-09-25",
-        "oiRatio": 0.4462669879997019,
+        "oiRatio": 0.44090536410842507,
         "alert": "normal"
       },
       "FU": {
         "code": "FU",
         "name": "燃油",
         "exchange": "SHFE",
-        "currentOI": 138712,
+        "currentOI": 139484,
         "historicalMaxOI": 880157,
         "historicalMaxDate": "2020-04-27",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.15759915560519316,
+        "oiRatio": 0.15847627184695456,
         "alert": "normal"
       },
       "BU": {
         "code": "BU",
         "name": "沥青",
         "exchange": "SHFE",
-        "currentOI": 119095,
+        "currentOI": 118913,
         "historicalMaxOI": 668607,
         "historicalMaxDate": "2016-09-27",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.17812406989457186,
+        "oiRatio": 0.1778518621551973,
         "alert": "normal"
       },
       "RU": {
         "code": "RU",
         "name": "橡胶",
         "exchange": "SHFE",
-        "currentOI": 196438,
+        "currentOI": 195578,
         "historicalMaxOI": 300869,
         "historicalMaxDate": "2023-05-08",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.652902093602199,
+        "oiRatio": 0.6500437067295068,
         "alert": "normal"
       },
       "SP": {
         "code": "SP",
         "name": "纸浆",
         "exchange": "SHFE",
-        "currentOI": 356801,
+        "currentOI": 357309,
         "historicalMaxOI": 450995,
         "historicalMaxDate": "2026-06-04",
         "dataStart": "2018-11-27",
-        "oiRatio": 0.7911418086675018,
+        "oiRatio": 0.7922682069646005,
         "alert": "normal"
       },
       "EB": {
         "code": "EB",
         "name": "苯乙烯",
         "exchange": "DCE",
-        "currentOI": 294516,
+        "currentOI": 294287,
         "historicalMaxOI": 469636,
         "historicalMaxDate": "2026-06-26",
         "dataStart": "2019-09-26",
-        "oiRatio": 0.6271154681498011,
+        "oiRatio": 0.6266278564675621,
         "alert": "normal"
       },
       "BR": {
         "code": "BR",
         "name": "合成橡胶",
         "exchange": "SHFE",
-        "currentOI": 93464,
+        "currentOI": 93141,
         "historicalMaxOI": 136399,
         "historicalMaxDate": "2023-09-07",
         "dataStart": "2023-07-28",
-        "oiRatio": 0.6852249649924119,
+        "oiRatio": 0.682856912440707,
         "alert": "normal"
       },
       "AO": {
         "code": "AO",
         "name": "氧化铝",
         "exchange": "SHFE",
-        "currentOI": 95137,
+        "currentOI": 94566,
         "historicalMaxOI": 555607,
         "historicalMaxDate": "2026-01-08",
         "dataStart": "2023-06-19",
-        "oiRatio": 0.17123074403310254,
+        "oiRatio": 0.17020303919857022,
         "alert": "normal"
       },
       "I": {
         "code": "I",
         "name": "铁矿石",
         "exchange": "DCE",
-        "currentOI": 702420,
+        "currentOI": 702621,
         "historicalMaxOI": 1096584,
         "historicalMaxDate": "2017-06-08",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.6405528441049659,
+        "oiRatio": 0.6407361405966164,
         "alert": "normal"
       },
       "JM": {
         "code": "JM",
         "name": "焦煤",
         "exchange": "DCE",
-        "currentOI": 395658,
+        "currentOI": 395741,
         "historicalMaxOI": 763605,
         "historicalMaxDate": "2025-09-16",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.5181448523778656,
+        "oiRatio": 0.5182535473183125,
         "alert": "normal"
       },
       "J": {
         "code": "J",
         "name": "焦炭",
         "exchange": "DCE",
-        "currentOI": 42527,
+        "currentOI": 42368,
         "historicalMaxOI": 223080,
         "historicalMaxDate": "2016-10-31",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.19063564640487718,
+        "oiRatio": 0.1899228976152053,
         "alert": "normal"
       },
       "C": {
         "code": "C",
         "name": "玉米",
         "exchange": "DCE",
-        "currentOI": 1647681,
+        "currentOI": 1652682,
         "historicalMaxOI": 1760261,
         "historicalMaxDate": "2017-02-08",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.9360435753561546,
+        "oiRatio": 0.9388846313131973,
         "alert": "near_high"
       },
       "CS": {
         "code": "CS",
         "name": "淀粉",
         "exchange": "DCE",
-        "currentOI": 396839,
+        "currentOI": 399330,
         "historicalMaxOI": 638868,
         "historicalMaxDate": "2017-02-14",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.6211596135664957,
+        "oiRatio": 0.6250586975713293,
         "alert": "normal"
       },
       "A": {
         "code": "A",
         "name": "豆一",
         "exchange": "DCE",
-        "currentOI": 283353,
+        "currentOI": 283593,
         "historicalMaxOI": 416645,
         "historicalMaxDate": "2026-08-20",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.6800825642933432,
+        "oiRatio": 0.6806585942469009,
         "alert": "normal"
       },
       "M": {
         "code": "M",
         "name": "豆粕",
         "exchange": "DCE",
-        "currentOI": 2067845,
+        "currentOI": 2064059,
         "historicalMaxOI": 2928149,
         "historicalMaxDate": "2026-09-17",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.7061952789970729,
+        "oiRatio": 0.7049023120066636,
         "alert": "normal"
       },
       "Y": {
         "code": "Y",
         "name": "豆油",
         "exchange": "DCE",
-        "currentOI": 573898,
+        "currentOI": 574084,
         "historicalMaxOI": 839796,
         "historicalMaxDate": "2026-01-29",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.6833778679584089,
+        "oiRatio": 0.6835993503184107,
         "alert": "normal"
       },
       "P": {
         "code": "P",
         "name": "棕榈油",
         "exchange": "DCE",
-        "currentOI": 669380,
+        "currentOI": 668615,
         "historicalMaxOI": 845921,
         "historicalMaxDate": "2020-01-10",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.791303206800635,
+        "oiRatio": 0.7903988670336828,
         "alert": "normal"
       },
       "V": {
         "code": "V",
         "name": "PVC",
         "exchange": "DCE",
-        "currentOI": 1002488,
+        "currentOI": 1001426,
         "historicalMaxOI": 1462620,
         "historicalMaxDate": "2025-11-18",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.6854056419302348,
+        "oiRatio": 0.6846795476610467,
         "alert": "normal"
       },
       "L": {
         "code": "L",
         "name": "聚乙烯",
         "exchange": "DCE",
-        "currentOI": 437937,
+        "currentOI": 436443,
         "historicalMaxOI": 620857,
         "historicalMaxDate": "2024-11-22",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.705374989731935,
+        "oiRatio": 0.7029686385109615,
         "alert": "normal"
       },
       "PP": {
         "code": "PP",
         "name": "聚丙烯",
         "exchange": "DCE",
-        "currentOI": 548526,
+        "currentOI": 546810,
         "historicalMaxOI": 721628,
         "historicalMaxDate": "2023-05-23",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.7601229442316539,
+        "oiRatio": 0.7577449877222059,
         "alert": "normal"
       },
       "EG": {
         "code": "EG",
         "name": "乙二醇",
         "exchange": "DCE",
-        "currentOI": 457925,
+        "currentOI": 455550,
         "historicalMaxOI": 549566,
         "historicalMaxDate": "2023-06-27",
         "dataStart": "2018-12-10",
-        "oiRatio": 0.833248417842443,
+        "oiRatio": 0.8289268258953428,
         "alert": "normal"
       },
       "PG": {
         "code": "PG",
         "name": "液化气",
         "exchange": "DCE",
-        "currentOI": 93203,
+        "currentOI": 93059,
         "historicalMaxOI": 159226,
         "historicalMaxDate": "2023-07-06",
         "dataStart": "2020-03-30",
-        "oiRatio": 0.5853503824752239,
+        "oiRatio": 0.5844460075615792,
         "alert": "normal"
       },
       "JD": {
         "code": "JD",
         "name": "鸡蛋",
         "exchange": "DCE",
-        "currentOI": 168806,
+        "currentOI": 167350,
         "historicalMaxOI": 528944,
         "historicalMaxDate": "2025-08-28",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.31913775371305847,
+        "oiRatio": 0.31638509936779696,
         "alert": "normal"
       },
       "LH": {
         "code": "LH",
         "name": "生猪",
         "exchange": "DCE",
-        "currentOI": 365803,
+        "currentOI": 365688,
         "historicalMaxOI": 386851,
         "historicalMaxDate": "2026-12-28",
         "dataStart": "2021-01-08",
-        "oiRatio": 0.945591455108039,
+        "oiRatio": 0.9452941830317099,
         "alert": "near_high"
       },
       "RR": {
@@ -402,110 +402,110 @@
         "code": "B",
         "name": "豆二",
         "exchange": "DCE",
-        "currentOI": 169464,
+        "currentOI": 169084,
         "historicalMaxOI": 240350,
         "historicalMaxDate": "2026-03-16",
         "dataStart": "2016-01-06",
-        "oiRatio": 0.7050717703349282,
+        "oiRatio": 0.703490742666944,
         "alert": "normal"
       },
       "FB": {
         "code": "FB",
         "name": "纤维板",
         "exchange": "DCE",
-        "currentOI": 8450,
+        "currentOI": 8454,
         "historicalMaxOI": 33300,
         "historicalMaxDate": "2024-01-11",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.25375375375375375,
+        "oiRatio": 0.2538738738738739,
         "alert": "normal"
       },
       "SR": {
         "code": "SR",
         "name": "白糖",
         "exchange": "CZCE",
-        "currentOI": 585619,
+        "currentOI": 587655,
         "historicalMaxOI": 785079,
         "historicalMaxDate": "2026-07-16",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.7459363962098082,
+        "oiRatio": 0.7485297657942704,
         "alert": "normal"
       },
       "CF": {
         "code": "CF",
         "name": "棉花",
         "exchange": "CZCE",
-        "currentOI": 813088,
+        "currentOI": 810748,
         "historicalMaxOI": 925465,
         "historicalMaxDate": "2026-01-07",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.8785723933374033,
+        "oiRatio": 0.8760439346706791,
         "alert": "normal"
       },
       "TA": {
         "code": "TA",
         "name": "PTA",
         "exchange": "CZCE",
-        "currentOI": 952272,
+        "currentOI": 954858,
         "historicalMaxOI": 2784649,
         "historicalMaxDate": "2020-12-17",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.3419720043711075,
+        "oiRatio": 0.34290066719360324,
         "alert": "normal"
       },
       "MA": {
         "code": "MA",
         "name": "甲醇",
         "exchange": "CZCE",
-        "currentOI": 1091943,
+        "currentOI": 1080440,
         "historicalMaxOI": 2021781,
         "historicalMaxDate": "2023-05-26",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.5400896536271733,
+        "oiRatio": 0.5344001155416932,
         "alert": "normal"
       },
       "FG": {
         "code": "FG",
         "name": "玻璃",
         "exchange": "CZCE",
-        "currentOI": 979915,
+        "currentOI": 978671,
         "historicalMaxOI": 2097295,
         "historicalMaxDate": "2026-07-16",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.4672280246698724,
+        "oiRatio": 0.4666348796902677,
         "alert": "normal"
       },
       "OI": {
         "code": "OI",
         "name": "菜油",
         "exchange": "CZCE",
-        "currentOI": 238346,
+        "currentOI": 239214,
         "historicalMaxOI": 471405,
         "historicalMaxDate": "2026-06-04",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.5056077046276556,
+        "oiRatio": 0.5074490088140771,
         "alert": "normal"
       },
       "RM": {
         "code": "RM",
         "name": "菜粕",
         "exchange": "CZCE",
-        "currentOI": 692108,
+        "currentOI": 693536,
         "historicalMaxOI": 1239807,
         "historicalMaxDate": "2024-07-17",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.5582385000246006,
+        "oiRatio": 0.5593902921987052,
         "alert": "normal"
       },
       "SA": {
         "code": "SA",
         "name": "纯碱",
         "exchange": "CZCE",
-        "currentOI": 1006333,
+        "currentOI": 1004367,
         "historicalMaxOI": 1801178,
         "historicalMaxDate": "2025-07-07",
         "dataStart": "2019-12-06",
-        "oiRatio": 0.5587082453816336,
+        "oiRatio": 0.5576167374906866,
         "alert": "normal"
       },
       "ZC": {
@@ -523,110 +523,110 @@
         "code": "UR",
         "name": "尿素",
         "exchange": "CZCE",
-        "currentOI": 244894,
+        "currentOI": 246334,
         "historicalMaxOI": 453910,
         "historicalMaxDate": "2023-06-12",
         "dataStart": "2019-08-09",
-        "oiRatio": 0.5395210504284991,
+        "oiRatio": 0.5426934854927188,
         "alert": "normal"
       },
       "AP": {
         "code": "AP",
         "name": "苹果",
         "exchange": "CZCE",
-        "currentOI": 243642,
+        "currentOI": 241071,
         "historicalMaxOI": 470354,
         "historicalMaxDate": "2021-05-20",
         "dataStart": "2017-12-25",
-        "oiRatio": 0.5179970830480872,
+        "oiRatio": 0.512530987298928,
         "alert": "normal"
       },
       "CJ": {
         "code": "CJ",
         "name": "红枣",
         "exchange": "CZCE",
-        "currentOI": 355555,
+        "currentOI": 360695,
         "historicalMaxOI": 378362,
         "historicalMaxDate": "2026-12-17",
         "dataStart": "2019-04-30",
-        "oiRatio": 0.9397217479556615,
+        "oiRatio": 0.9533066217009107,
         "alert": "near_high"
       },
       "PK": {
         "code": "PK",
         "name": "花生",
         "exchange": "CZCE",
-        "currentOI": 272964,
+        "currentOI": 271353,
         "historicalMaxOI": 333585,
         "historicalMaxDate": "2026-12-24",
         "dataStart": "2021-02-01",
-        "oiRatio": 0.8182742029767526,
+        "oiRatio": 0.8134448491389001,
         "alert": "normal"
       },
       "SF": {
         "code": "SF",
         "name": "硅铁",
         "exchange": "CZCE",
-        "currentOI": 239565,
+        "currentOI": 242277,
         "historicalMaxOI": 482865,
         "historicalMaxDate": "2026-09-04",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.4961324593830574,
+        "oiRatio": 0.5017489360380231,
         "alert": "normal"
       },
       "SM": {
         "code": "SM",
         "name": "锰硅",
         "exchange": "CZCE",
-        "currentOI": 319132,
+        "currentOI": 317150,
         "historicalMaxOI": 850828,
         "historicalMaxDate": "2024-05-13",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.3750840357863164,
+        "oiRatio": 0.37275454028311245,
         "alert": "normal"
       },
       "PX": {
         "code": "PX",
         "name": "对二甲苯",
         "exchange": "CZCE",
-        "currentOI": 140420,
+        "currentOI": 140536,
         "historicalMaxOI": 284299,
         "historicalMaxDate": "2025-12-22",
         "dataStart": "2023-09-15",
-        "oiRatio": 0.4939166159571437,
+        "oiRatio": 0.49432463708982444,
         "alert": "normal"
       },
       "SH": {
         "code": "SH",
         "name": "烧碱",
         "exchange": "CZCE",
-        "currentOI": 288447,
+        "currentOI": 289776,
         "historicalMaxOI": 351629,
         "historicalMaxDate": "2026-10-28",
         "dataStart": "2023-09-15",
-        "oiRatio": 0.8203162992813449,
+        "oiRatio": 0.8240958510248018,
         "alert": "normal"
       },
       "PR": {
         "code": "PR",
         "name": "瓶片",
         "exchange": "CZCE",
-        "currentOI": 32275,
+        "currentOI": 32739,
         "historicalMaxOI": 69058,
         "historicalMaxDate": "2026-09-16",
         "dataStart": "2024-08-30",
-        "oiRatio": 0.4673607692084914,
+        "oiRatio": 0.47407975904312316,
         "alert": "normal"
       },
       "RS": {
         "code": "RS",
         "name": "油菜籽",
         "exchange": "CZCE",
-        "currentOI": 9801,
+        "currentOI": 9799,
         "historicalMaxOI": 16717,
         "historicalMaxDate": "2026-09-30",
         "dataStart": "2016-01-05",
-        "oiRatio": 0.5862894059938984,
+        "oiRatio": 0.5861697673027457,
         "alert": "normal"
       },
       "WH": {
@@ -677,99 +677,99 @@
         "code": "CY",
         "name": "棉纱",
         "exchange": "CZCE",
-        "currentOI": 14201,
+        "currentOI": 14193,
         "historicalMaxOI": 25788,
         "historicalMaxDate": "2025-02-20",
         "dataStart": "2017-08-21",
-        "oiRatio": 0.550682487978905,
+        "oiRatio": 0.5503722661703118,
         "alert": "normal"
       },
       "PF": {
         "code": "PF",
         "name": "短纤",
         "exchange": "CZCE",
-        "currentOI": 142031,
+        "currentOI": 141623,
         "historicalMaxOI": 588713,
         "historicalMaxDate": "2023-09-12",
         "dataStart": "2020-10-12",
-        "oiRatio": 0.2412567753727198,
+        "oiRatio": 0.24056373818821736,
         "alert": "normal"
       },
       "SC": {
         "code": "SC",
         "name": "原油",
         "exchange": "INE",
-        "currentOI": 28892,
+        "currentOI": 28362,
         "historicalMaxOI": 70909,
         "historicalMaxDate": "2020-05-21",
         "dataStart": "2018-03-27",
-        "oiRatio": 0.4074518044253903,
+        "oiRatio": 0.39997743586850754,
         "alert": "normal"
       },
       "LU": {
         "code": "LU",
         "name": "低硫油",
         "exchange": "INE",
-        "currentOI": 50250,
+        "currentOI": 49993,
         "historicalMaxOI": 222362,
         "historicalMaxDate": "2023-08-10",
         "dataStart": "2020-06-22",
-        "oiRatio": 0.22598285678308344,
+        "oiRatio": 0.22482708376431224,
         "alert": "normal"
       },
       "NR": {
         "code": "NR",
         "name": "20号胶",
         "exchange": "INE",
-        "currentOI": 49467,
+        "currentOI": 48722,
         "historicalMaxOI": 110747,
         "historicalMaxDate": "2025-02-14",
         "dataStart": "2019-08-12",
-        "oiRatio": 0.4466667268639331,
+        "oiRatio": 0.439939682339025,
         "alert": "normal"
       },
       "BC": {
         "code": "BC",
         "name": "国际铜",
         "exchange": "INE",
-        "currentOI": 11905,
+        "currentOI": 11888,
         "historicalMaxOI": 55687,
         "historicalMaxDate": "2023-07-26",
         "dataStart": "2020-11-19",
-        "oiRatio": 0.21378418661447016,
+        "oiRatio": 0.21347890890153895,
         "alert": "normal"
       },
       "EC": {
         "code": "EC",
         "name": "欧线集运",
         "exchange": "INE",
-        "currentOI": 26037,
+        "currentOI": 26157,
         "historicalMaxOI": 134931,
         "historicalMaxDate": "2023-12-21",
         "dataStart": "2023-08-18",
-        "oiRatio": 0.192965293372168,
+        "oiRatio": 0.1938546368143718,
         "alert": "normal"
       },
       "SI": {
         "code": "SI",
         "name": "工业硅",
         "exchange": "GFEX",
-        "currentOI": 239991,
+        "currentOI": 239076,
         "historicalMaxOI": 402890,
         "historicalMaxDate": "2025-07-14",
         "dataStart": "2022-12-23",
-        "oiRatio": 0.595673757104917,
+        "oiRatio": 0.5934026657400283,
         "alert": "normal"
       },
       "LC": {
         "code": "LC",
         "name": "碳酸锂",
         "exchange": "GFEX",
-        "currentOI": 412025,
+        "currentOI": 413955,
         "historicalMaxOI": 672711,
         "historicalMaxDate": "2025-12-18",
         "dataStart": "2023-07-21",
-        "oiRatio": 0.6124844100958658,
+        "oiRatio": 0.615353398413286,
         "alert": "normal"
       }
     },
@@ -785,17 +785,17 @@
         "marginPerLotLong": 3399.9,
         "marginPerLotShort": 3399.9,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 283353,
-        "latestPrice": 4834.0,
+        "openInterest": 283013,
+        "latestPrice": 4849.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 283353,
+          "currentOI": 283593,
           "historicalMaxOI": 416645,
           "historicalMaxDate": "2026-08-20",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.6800825642933432,
+          "oiRatio": 0.6806585942469009,
           "alert": "normal"
         }
       },
@@ -810,17 +810,17 @@
         "marginPerLotLong": 32670.0,
         "marginPerLotShort": 32670.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "千克",
-        "openInterest": 232735,
-        "latestPrice": 9632.0,
+        "openInterest": 233655,
+        "latestPrice": 9557.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 232735,
+          "currentOI": 233626,
           "historicalMaxOI": 711182,
           "historicalMaxDate": "2019-08-29",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.32725097091883654,
+          "oiRatio": 0.3285038147759645,
           "alert": "normal"
         }
       },
@@ -835,17 +835,17 @@
         "marginPerLotLong": 9817.5,
         "marginPerLotShort": 9817.5,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 250428,
-        "latestPrice": 17560.0,
+        "openInterest": 251249,
+        "latestPrice": 17480.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 250428,
+          "currentOI": 251143,
           "historicalMaxOI": 446659,
           "historicalMaxDate": "2025-11-13",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.5606693249212487,
+          "oiRatio": 0.5622700986658726,
           "alert": "normal"
         }
       },
@@ -860,17 +860,17 @@
         "marginPerLotLong": 5790.4,
         "marginPerLotShort": 5790.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 95137,
-        "latestPrice": 2623.0,
+        "openInterest": 94584,
+        "latestPrice": 2626.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 95137,
+          "currentOI": 94566,
           "historicalMaxOI": 555607,
           "historicalMaxDate": "2026-01-08",
           "dataStart": "2023-06-19",
-          "oiRatio": 0.17123074403310254,
+          "oiRatio": 0.17020303919857022,
           "alert": "normal"
         }
       },
@@ -885,17 +885,17 @@
         "marginPerLotLong": 4159.8,
         "marginPerLotShort": 4159.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 243642,
-        "latestPrice": 4638.0,
+        "openInterest": 241084,
+        "latestPrice": 4626.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 243642,
+          "currentOI": 241071,
           "historicalMaxOI": 470354,
           "historicalMaxDate": "2021-05-20",
           "dataStart": "2017-12-25",
-          "oiRatio": 0.5179970830480872,
+          "oiRatio": 0.512530987298928,
           "alert": "normal"
         }
       },
@@ -910,17 +910,17 @@
         "marginPerLotLong": 122934.4,
         "marginPerLotShort": 122934.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "克",
-        "openInterest": 140683,
-        "latestPrice": 758.68,
+        "openInterest": 141206,
+        "latestPrice": 755.74,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 140683,
+          "currentOI": 141247,
           "historicalMaxOI": 304793,
           "historicalMaxDate": "2019-08-29",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.4615689992880414,
+          "oiRatio": 0.4634194354857231,
           "alert": "normal"
         }
       },
@@ -935,17 +935,17 @@
         "marginPerLotLong": 2622.2,
         "marginPerLotShort": 2622.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 169464,
-        "latestPrice": 3748.0,
+        "openInterest": 169105,
+        "latestPrice": 3744.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 169464,
+          "currentOI": 169084,
           "historicalMaxOI": 240350,
           "historicalMaxDate": "2026-03-16",
           "dataStart": "2016-01-06",
-          "oiRatio": 0.7050717703349282,
+          "oiRatio": 0.703490742666944,
           "alert": "normal"
         }
       },
@@ -960,17 +960,17 @@
         "marginPerLotLong": 45199.0,
         "marginPerLotShort": 45199.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 11905,
-        "latestPrice": 82690.0,
+        "openInterest": 11886,
+        "latestPrice": 82520.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 11905,
+          "currentOI": 11888,
           "historicalMaxOI": 55687,
           "historicalMaxDate": "2023-07-26",
           "dataStart": "2020-11-19",
-          "oiRatio": 0.21378418661447016,
+          "oiRatio": 0.21347890890153895,
           "alert": "normal"
         }
       },
@@ -985,17 +985,17 @@
         "marginPerLotLong": 10680.0,
         "marginPerLotShort": 10680.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 93464,
-        "latestPrice": 17450.0,
+        "openInterest": 93199,
+        "latestPrice": 17515.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 93464,
+          "currentOI": 93141,
           "historicalMaxOI": 136399,
           "historicalMaxDate": "2023-09-07",
           "dataStart": "2023-07-28",
-          "oiRatio": 0.6852249649924119,
+          "oiRatio": 0.682856912440707,
           "alert": "normal"
         }
       },
@@ -1010,17 +1010,17 @@
         "marginPerLotLong": 5140.8,
         "marginPerLotShort": 5140.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 119095,
-        "latestPrice": 4238.0,
+        "openInterest": 118879,
+        "latestPrice": 4280.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 119095,
+          "currentOI": 118913,
           "historicalMaxOI": 668607,
           "historicalMaxDate": "2016-09-27",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.17812406989457186,
+          "oiRatio": 0.1778518621551973,
           "alert": "normal"
         }
       },
@@ -1035,17 +1035,17 @@
         "marginPerLotLong": 1491.0,
         "marginPerLotShort": 1491.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 1647681,
-        "latestPrice": 2118.0,
+        "openInterest": 1652308,
+        "latestPrice": 2117.0,
         "isAnomaly": true,
         "oiAnalysis": {
-          "currentOI": 1647681,
+          "currentOI": 1652682,
           "historicalMaxOI": 1760261,
           "historicalMaxDate": "2017-02-08",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.9360435753561546,
+          "oiRatio": 0.9388846313131973,
           "alert": "near_high"
         }
       },
@@ -1060,17 +1060,17 @@
         "marginPerLotLong": 5026.0,
         "marginPerLotShort": 5026.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 813088,
-        "latestPrice": 14390.0,
+        "openInterest": 810694,
+        "latestPrice": 14400.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 813088,
+          "currentOI": 810748,
           "historicalMaxOI": 925465,
           "historicalMaxDate": "2026-01-07",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.8785723933374033,
+          "oiRatio": 0.8760439346706791,
           "alert": "normal"
         }
       },
@@ -1085,17 +1085,17 @@
         "marginPerLotLong": 1988.0,
         "marginPerLotShort": 1988.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 355557,
-        "latestPrice": 5020.0,
+        "openInterest": 361934,
+        "latestPrice": 5010.0,
         "isAnomaly": true,
         "oiAnalysis": {
-          "currentOI": 355555,
+          "currentOI": 360695,
           "historicalMaxOI": 378362,
           "historicalMaxDate": "2026-12-17",
           "dataStart": "2019-04-30",
-          "oiRatio": 0.9397217479556615,
+          "oiRatio": 0.9533066217009107,
           "alert": "near_high"
         }
       },
@@ -1110,17 +1110,17 @@
         "marginPerLotLong": 1420.2,
         "marginPerLotShort": 1420.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 396839,
-        "latestPrice": 2349.0,
+        "openInterest": 399757,
+        "latestPrice": 2346.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 396839,
+          "currentOI": 399330,
           "historicalMaxOI": 638868,
           "historicalMaxDate": "2017-02-14",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.6211596135664957,
+          "oiRatio": 0.6250586975713293,
           "alert": "normal"
         }
       },
@@ -1135,17 +1135,17 @@
         "marginPerLotLong": 50308.5,
         "marginPerLotShort": 50308.5,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 178446,
-        "latestPrice": 91850.0,
+        "openInterest": 178591,
+        "latestPrice": 91830.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 178446,
+          "currentOI": 178542,
           "historicalMaxOI": 293384,
           "historicalMaxDate": "2025-10-27",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.6082335778365555,
+          "oiRatio": 0.608560794044665,
           "alert": "normal"
         }
       },
@@ -1160,17 +1160,17 @@
         "marginPerLotLong": 5005.0,
         "marginPerLotShort": 5005.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 14201,
-        "latestPrice": 20110.0,
+        "openInterest": 14189,
+        "latestPrice": 20115.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 14201,
+          "currentOI": 14193,
           "historicalMaxOI": 25788,
           "historicalMaxDate": "2025-02-20",
           "dataStart": "2017-08-21",
-          "oiRatio": 0.550682487978905,
+          "oiRatio": 0.5503722661703118,
           "alert": "normal"
         }
       },
@@ -1185,17 +1185,17 @@
         "marginPerLotLong": 3040.8,
         "marginPerLotShort": 3040.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 294516,
-        "latestPrice": 8544.0,
+        "openInterest": 294863,
+        "latestPrice": 8644.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 294516,
+          "currentOI": 294287,
           "historicalMaxOI": 469636,
           "historicalMaxDate": "2026-06-26",
           "dataStart": "2019-09-26",
-          "oiRatio": 0.6271154681498011,
+          "oiRatio": 0.6266278564675621,
           "alert": "normal"
         }
       },
@@ -1210,17 +1210,17 @@
         "marginPerLotLong": 38216.0,
         "marginPerLotShort": 38216.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "点",
-        "openInterest": 26037,
-        "latestPrice": 2267.5,
+        "openInterest": 26148,
+        "latestPrice": 2225.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 26037,
+          "currentOI": 26157,
           "historicalMaxOI": 134931,
           "historicalMaxDate": "2023-12-21",
           "dataStart": "2023-08-18",
-          "oiRatio": 0.192965293372168,
+          "oiRatio": 0.1938546368143718,
           "alert": "normal"
         }
       },
@@ -1235,17 +1235,17 @@
         "marginPerLotLong": 3373.3,
         "marginPerLotShort": 3373.3,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 457925,
-        "latestPrice": 4724.0,
+        "openInterest": 455462,
+        "latestPrice": 4766.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 457925,
+          "currentOI": 455550,
           "historicalMaxOI": 549566,
           "historicalMaxDate": "2023-06-27",
           "dataStart": "2018-12-10",
-          "oiRatio": 0.833248417842443,
+          "oiRatio": 0.8289268258953428,
           "alert": "normal"
         }
       },
@@ -1260,17 +1260,17 @@
         "marginPerLotLong": 1101.0,
         "marginPerLotShort": 1101.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "立方米",
-        "openInterest": 8450,
-        "latestPrice": 1103.5,
+        "openInterest": 8455,
+        "latestPrice": 1104.5,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 8450,
+          "currentOI": 8454,
           "historicalMaxOI": 33300,
           "historicalMaxDate": "2024-01-11",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.25375375375375375,
+          "oiRatio": 0.2538738738738739,
           "alert": "normal"
         }
       },
@@ -1285,17 +1285,17 @@
         "marginPerLotLong": 1654.2,
         "marginPerLotShort": 1654.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 979915,
-        "latestPrice": 914.0,
+        "openInterest": 978441,
+        "latestPrice": 916.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 979915,
+          "currentOI": 978671,
           "historicalMaxOI": 2097295,
           "historicalMaxDate": "2026-07-16",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.4672280246698724,
+          "oiRatio": 0.4666348796902677,
           "alert": "normal"
         }
       },
@@ -1310,17 +1310,17 @@
         "marginPerLotLong": 5772.8,
         "marginPerLotShort": 5772.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 138712,
-        "latestPrice": 3567.0,
+        "openInterest": 139822,
+        "latestPrice": 3629.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 138712,
+          "currentOI": 139484,
           "historicalMaxOI": 880157,
           "historicalMaxDate": "2020-04-27",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.15759915560519316,
+          "oiRatio": 0.15847627184695456,
           "alert": "normal"
         }
       },
@@ -1335,17 +1335,17 @@
         "marginPerLotLong": 2153.2,
         "marginPerLotShort": 2153.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 1905918,
-        "latestPrice": 3078.0,
+        "openInterest": 1904418,
+        "latestPrice": 3076.0,
         "isAnomaly": true,
         "oiAnalysis": {
-          "currentOI": 1905918,
+          "currentOI": 1904602,
           "historicalMaxOI": 2107115,
           "historicalMaxDate": "2026-05-11",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.9045154156275287,
+          "oiRatio": 0.9038908649978763,
           "alert": "near_high"
         }
       },
@@ -1360,17 +1360,17 @@
         "marginPerLotLong": 6677.0,
         "marginPerLotShort": 6677.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 702420,
-        "latestPrice": 602.0,
+        "openInterest": 702702,
+        "latestPrice": 602.5,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 702420,
+          "currentOI": 702621,
           "historicalMaxOI": 1096584,
           "historicalMaxDate": "2017-06-08",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.6405528441049659,
+          "oiRatio": 0.6407361405966164,
           "alert": "normal"
         }
       },
@@ -1385,17 +1385,17 @@
         "marginPerLotLong": 23640.0,
         "marginPerLotShort": 23640.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 42527,
-        "latestPrice": 1977.0,
+        "openInterest": 42344,
+        "latestPrice": 1967.5,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 42527,
+          "currentOI": 42368,
           "historicalMaxOI": 223080,
           "historicalMaxDate": "2016-10-31",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.19063564640487718,
+          "oiRatio": 0.1899228976152053,
           "alert": "normal"
         }
       },
@@ -1410,17 +1410,17 @@
         "marginPerLotLong": 2004.8,
         "marginPerLotShort": 2004.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "500kg",
-        "openInterest": 168806,
-        "latestPrice": 2870.0,
+        "openInterest": 167097,
+        "latestPrice": 2873.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 168806,
+          "currentOI": 167350,
           "historicalMaxOI": 528944,
           "historicalMaxDate": "2025-08-28",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.31913775371305847,
+          "oiRatio": 0.31638509936779696,
           "alert": "normal"
         }
       },
@@ -1435,17 +1435,17 @@
         "marginPerLotLong": 9878.4,
         "marginPerLotShort": 9878.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 395658,
-        "latestPrice": 1389.0,
+        "openInterest": 395765,
+        "latestPrice": 1383.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 395658,
+          "currentOI": 395741,
           "historicalMaxOI": 763605,
           "historicalMaxDate": "2025-09-16",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.5181448523778656,
+          "oiRatio": 0.5182535473183125,
           "alert": "normal"
         }
       },
@@ -1460,7 +1460,7 @@
         "marginPerLotLong": 7986.0,
         "marginPerLotShort": 7986.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
         "openInterest": 0,
         "latestPrice": 2758.0,
@@ -1485,17 +1485,17 @@
         "marginPerLotLong": 2790.2,
         "marginPerLotShort": 2790.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 437937,
-        "latestPrice": 7904.0,
+        "openInterest": 436270,
+        "latestPrice": 7945.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 437937,
+          "currentOI": 436443,
           "historicalMaxOI": 620857,
           "historicalMaxDate": "2024-11-22",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.705374989731935,
+          "oiRatio": 0.7029686385109615,
           "alert": "normal"
         }
       },
@@ -1510,17 +1510,17 @@
         "marginPerLotLong": 12849.0,
         "marginPerLotShort": 12849.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 412025,
-        "latestPrice": 85580.0,
+        "openInterest": 414205,
+        "latestPrice": 85720.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 412025,
+          "currentOI": 413955,
           "historicalMaxOI": 672711,
           "historicalMaxDate": "2025-12-18",
           "dataStart": "2023-07-21",
-          "oiRatio": 0.6124844100958658,
+          "oiRatio": 0.615353398413286,
           "alert": "normal"
         }
       },
@@ -1535,17 +1535,17 @@
         "marginPerLotLong": 10822.4,
         "marginPerLotShort": 10822.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 365803,
-        "latestPrice": 8425.0,
+        "openInterest": 365590,
+        "latestPrice": 8365.0,
         "isAnomaly": true,
         "oiAnalysis": {
-          "currentOI": 365803,
+          "currentOI": 365688,
           "historicalMaxOI": 386851,
           "historicalMaxDate": "2026-12-28",
           "dataStart": "2021-01-08",
-          "oiRatio": 0.945591455108039,
+          "oiRatio": 0.9452941830317099,
           "alert": "near_high"
         }
       },
@@ -1560,7 +1560,7 @@
         "marginPerLotLong": 2360.0,
         "marginPerLotShort": 2360.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
         "openInterest": 0,
         "latestPrice": 2535.0,
@@ -1585,17 +1585,17 @@
         "marginPerLotLong": 6995.2,
         "marginPerLotShort": 6995.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 50250,
-        "latestPrice": 4273.0,
+        "openInterest": 50117,
+        "latestPrice": 4338.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 50250,
+          "currentOI": 49993,
           "historicalMaxOI": 222362,
           "historicalMaxDate": "2023-08-10",
           "dataStart": "2020-06-22",
-          "oiRatio": 0.22598285678308344,
+          "oiRatio": 0.22482708376431224,
           "alert": "normal"
         }
       },
@@ -1610,17 +1610,17 @@
         "marginPerLotLong": 2013.2,
         "marginPerLotShort": 2013.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 2067845,
-        "latestPrice": 2867.0,
+        "openInterest": 2063926,
+        "latestPrice": 2870.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 2067845,
+          "currentOI": 2064059,
           "historicalMaxOI": 2928149,
           "historicalMaxDate": "2026-09-17",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.7061952789970729,
+          "oiRatio": 0.7049023120066636,
           "alert": "normal"
         }
       },
@@ -1635,17 +1635,17 @@
         "marginPerLotLong": 2220.4,
         "marginPerLotShort": 2220.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 1091943,
-        "latestPrice": 3066.0,
+        "openInterest": 1079436,
+        "latestPrice": 3101.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 1091943,
+          "currentOI": 1080440,
           "historicalMaxOI": 2021781,
           "historicalMaxDate": "2023-05-26",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.5400896536271733,
+          "oiRatio": 0.5344001155416932,
           "alert": "normal"
         }
       },
@@ -1660,17 +1660,17 @@
         "marginPerLotLong": 13201.2,
         "marginPerLotShort": 13201.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 161836,
-        "latestPrice": 110010.0,
+        "openInterest": 161942,
+        "latestPrice": 109910.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 161836,
+          "currentOI": 161917,
           "historicalMaxOI": 358806,
           "historicalMaxDate": "2017-01-25",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.45104039508815347,
+          "oiRatio": 0.45126614382145225,
           "alert": "normal"
         }
       },
@@ -1685,17 +1685,17 @@
         "marginPerLotLong": 16029.0,
         "marginPerLotShort": 16029.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 49467,
-        "latestPrice": 17430.0,
+        "openInterest": 48675,
+        "latestPrice": 17405.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 49467,
+          "currentOI": 48722,
           "historicalMaxOI": 110747,
           "historicalMaxDate": "2025-02-14",
           "dataStart": "2019-08-12",
-          "oiRatio": 0.4466667268639331,
+          "oiRatio": 0.439939682339025,
           "alert": "normal"
         }
       },
@@ -1710,17 +1710,17 @@
         "marginPerLotLong": 6542.9,
         "marginPerLotShort": 6542.9,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 238346,
-        "latestPrice": 9282.0,
+        "openInterest": 239379,
+        "latestPrice": 9246.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 238346,
+          "currentOI": 239214,
           "historicalMaxOI": 471405,
           "historicalMaxDate": "2026-06-04",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.5056077046276556,
+          "oiRatio": 0.5074490088140771,
           "alert": "normal"
         }
       },
@@ -1735,17 +1735,17 @@
         "marginPerLotLong": 7525.6,
         "marginPerLotShort": 7525.6,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 669380,
-        "latestPrice": 9437.0,
+        "openInterest": 668481,
+        "latestPrice": 9412.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 669380,
+          "currentOI": 668615,
           "historicalMaxOI": 845921,
           "historicalMaxDate": "2020-01-10",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.791303206800635,
+          "oiRatio": 0.7903988670336828,
           "alert": "normal"
         }
       },
@@ -1760,17 +1760,17 @@
         "marginPerLotLong": 8555.25,
         "marginPerLotShort": 8555.25,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 56855,
-        "latestPrice": 15400.0,
+        "openInterest": 56637,
+        "latestPrice": 15415.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 56855,
+          "currentOI": 56664,
           "historicalMaxOI": 137369,
           "historicalMaxDate": "2024-06-19",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.4138852288362003,
+          "oiRatio": 0.4124948132402507,
           "alert": "normal"
         }
       },
@@ -1785,17 +1785,17 @@
         "marginPerLotLong": 2658.6,
         "marginPerLotShort": 2658.6,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 142031,
-        "latestPrice": 7516.0,
+        "openInterest": 141653,
+        "latestPrice": 7620.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 142031,
+          "currentOI": 141623,
           "historicalMaxOI": 588713,
           "historicalMaxDate": "2023-09-12",
           "dataStart": "2020-10-12",
-          "oiRatio": 0.2412567753727198,
+          "oiRatio": 0.24056373818821736,
           "alert": "normal"
         }
       },
@@ -1810,17 +1810,17 @@
         "marginPerLotLong": 12551.0,
         "marginPerLotShort": 12551.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 93203,
-        "latestPrice": 5714.0,
+        "openInterest": 93055,
+        "latestPrice": 5772.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 93203,
+          "currentOI": 93059,
           "historicalMaxOI": 159226,
           "historicalMaxDate": "2023-07-06",
           "dataStart": "2020-03-30",
-          "oiRatio": 0.5853503824752239,
+          "oiRatio": 0.5844460075615792,
           "alert": "normal"
         }
       },
@@ -1835,17 +1835,17 @@
         "marginPerLotLong": 2619.4,
         "marginPerLotShort": 2619.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 272964,
-        "latestPrice": 7494.0,
+        "openInterest": 271196,
+        "latestPrice": 7500.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 272964,
+          "currentOI": 271353,
           "historicalMaxOI": 333585,
           "historicalMaxDate": "2026-12-24",
           "dataStart": "2021-02-01",
-          "oiRatio": 0.8182742029767526,
+          "oiRatio": 0.8134448491389001,
           "alert": "normal"
         }
       },
@@ -1860,17 +1860,17 @@
         "marginPerLotLong": 2935.8,
         "marginPerLotShort": 2935.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 548526,
-        "latestPrice": 8276.0,
+        "openInterest": 547532,
+        "latestPrice": 8330.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 548526,
+          "currentOI": 546810,
           "historicalMaxOI": 721628,
           "historicalMaxDate": "2023-05-23",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.7601229442316539,
+          "oiRatio": 0.7577449877222059,
           "alert": "normal"
         }
       },
@@ -1885,17 +1885,17 @@
         "marginPerLotLong": 8019.9,
         "marginPerLotShort": 8019.9,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 32275,
-        "latestPrice": 7616.0,
+        "openInterest": 32711,
+        "latestPrice": 7694.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 32275,
+          "currentOI": 32739,
           "historicalMaxOI": 69058,
           "historicalMaxDate": "2026-09-16",
           "dataStart": "2024-08-30",
-          "oiRatio": 0.4673607692084914,
+          "oiRatio": 0.47407975904312316,
           "alert": "normal"
         }
       },
@@ -1910,17 +1910,17 @@
         "marginPerLotLong": 2837.8,
         "marginPerLotShort": 2837.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 140420,
-        "latestPrice": 8038.0,
+        "openInterest": 140600,
+        "latestPrice": 8166.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 140420,
+          "currentOI": 140536,
           "historicalMaxOI": 284299,
           "historicalMaxDate": "2025-12-22",
           "dataStart": "2023-09-15",
-          "oiRatio": 0.4939166159571437,
+          "oiRatio": 0.49432463708982444,
           "alert": "normal"
         }
       },
@@ -1935,17 +1935,17 @@
         "marginPerLotLong": 2058.0,
         "marginPerLotShort": 2058.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 1926304,
-        "latestPrice": 2934.0,
+        "openInterest": 1926418,
+        "latestPrice": 2928.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 1926304,
+          "currentOI": 1926300,
           "historicalMaxOI": 2441388,
           "historicalMaxDate": "2025-05-28",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.7890200164824273,
+          "oiRatio": 0.7890183780701797,
           "alert": "normal"
         }
       },
@@ -1960,7 +1960,7 @@
         "marginPerLotLong": 7437.0,
         "marginPerLotShort": 7437.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
         "openInterest": 0,
         "latestPrice": 2500.0,
@@ -1985,17 +1985,17 @@
         "marginPerLotLong": 1501.5,
         "marginPerLotShort": 1501.5,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 692108,
-        "latestPrice": 2135.0,
+        "openInterest": 693637,
+        "latestPrice": 2131.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 692108,
+          "currentOI": 693536,
           "historicalMaxOI": 1239807,
           "historicalMaxDate": "2024-07-17",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.5582385000246006,
+          "oiRatio": 0.5593902921987052,
           "alert": "normal"
         }
       },
@@ -2010,10 +2010,10 @@
         "marginPerLotLong": 2057.4,
         "marginPerLotShort": 2057.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
         "openInterest": 14680,
-        "latestPrice": 3430.0,
+        "latestPrice": 3432.0,
         "isAnomaly": false,
         "oiAnalysis": {
           "currentOI": 14680,
@@ -2035,17 +2035,17 @@
         "marginPerLotLong": 10890.0,
         "marginPerLotShort": 10890.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 9801,
-        "latestPrice": 5465.0,
+        "openInterest": 9799,
+        "latestPrice": 5440.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 9801,
+          "currentOI": 9799,
           "historicalMaxOI": 16717,
           "historicalMaxDate": "2026-09-30",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.5862894059938984,
+          "oiRatio": 0.5861697673027457,
           "alert": "normal"
         }
       },
@@ -2060,17 +2060,17 @@
         "marginPerLotLong": 18585.0,
         "marginPerLotShort": 18585.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 196438,
-        "latestPrice": 20280.0,
+        "openInterest": 195620,
+        "latestPrice": 20235.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 196438,
+          "currentOI": 195578,
           "historicalMaxOI": 300869,
           "historicalMaxDate": "2023-05-08",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.652902093602199,
+          "oiRatio": 0.6500437067295068,
           "alert": "normal"
         }
       },
@@ -2085,17 +2085,17 @@
         "marginPerLotLong": 1640.0,
         "marginPerLotShort": 1640.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 1006333,
+        "openInterest": 1003806,
         "latestPrice": 1026.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 1006333,
+          "currentOI": 1004367,
           "historicalMaxOI": 1801178,
           "historicalMaxDate": "2025-07-07",
           "dataStart": "2019-12-06",
-          "oiRatio": 0.5587082453816336,
+          "oiRatio": 0.5576167374906866,
           "alert": "normal"
         }
       },
@@ -2110,17 +2110,17 @@
         "marginPerLotLong": 90704.0,
         "marginPerLotShort": 90704.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "桶",
-        "openInterest": 28892,
-        "latestPrice": 549.0,
+        "openInterest": 28342,
+        "latestPrice": 558.2,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 28892,
+          "currentOI": 28362,
           "historicalMaxOI": 70909,
           "historicalMaxDate": "2020-05-21",
           "dataStart": "2018-03-27",
-          "oiRatio": 0.4074518044253903,
+          "oiRatio": 0.39997743586850754,
           "alert": "normal"
         }
       },
@@ -2135,17 +2135,17 @@
         "marginPerLotLong": 2045.4,
         "marginPerLotShort": 2045.4,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 239565,
-        "latestPrice": 5852.0,
+        "openInterest": 243158,
+        "latestPrice": 5802.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 239565,
+          "currentOI": 242277,
           "historicalMaxOI": 482865,
           "historicalMaxDate": "2026-09-04",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.4961324593830574,
+          "oiRatio": 0.5017489360380231,
           "alert": "normal"
         }
       },
@@ -2160,17 +2160,17 @@
         "marginPerLotLong": 3477.6,
         "marginPerLotShort": 3477.6,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 288447,
-        "latestPrice": 1449.0,
+        "openInterest": 289892,
+        "latestPrice": 1443.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 288447,
+          "currentOI": 289776,
           "historicalMaxOI": 351629,
           "historicalMaxDate": "2026-10-28",
           "dataStart": "2023-09-15",
-          "oiRatio": 0.8203162992813449,
+          "oiRatio": 0.8240958510248018,
           "alert": "normal"
         }
       },
@@ -2185,17 +2185,17 @@
         "marginPerLotLong": 4087.5,
         "marginPerLotShort": 4087.5,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 239991,
-        "latestPrice": 8160.0,
+        "openInterest": 239510,
+        "latestPrice": 8145.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 239991,
+          "currentOI": 239076,
           "historicalMaxOI": 402890,
           "historicalMaxDate": "2025-07-14",
           "dataStart": "2022-12-23",
-          "oiRatio": 0.595673757104917,
+          "oiRatio": 0.5934026657400283,
           "alert": "normal"
         }
       },
@@ -2210,17 +2210,17 @@
         "marginPerLotLong": 2071.3,
         "marginPerLotShort": 2071.3,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 319132,
-        "latestPrice": 5932.0,
+        "openInterest": 317601,
+        "latestPrice": 5894.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 319132,
+          "currentOI": 317150,
           "historicalMaxOI": 850828,
           "historicalMaxDate": "2024-05-13",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.3750840357863164,
+          "oiRatio": 0.37275454028311245,
           "alert": "normal"
         }
       },
@@ -2235,17 +2235,17 @@
         "marginPerLotLong": 41262.2,
         "marginPerLotShort": 41262.2,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 54605,
-        "latestPrice": 289180.0,
+        "openInterest": 55278,
+        "latestPrice": 287840.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 54605,
+          "currentOI": 55273,
           "historicalMaxOI": 77521,
           "historicalMaxDate": "2023-03-13",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.7043897782536345,
+          "oiRatio": 0.7130067981579185,
           "alert": "normal"
         }
       },
@@ -2260,17 +2260,17 @@
         "marginPerLotLong": 3108.0,
         "marginPerLotShort": 3108.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 356801,
-        "latestPrice": 4414.0,
+        "openInterest": 356576,
+        "latestPrice": 4428.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 356801,
+          "currentOI": 357309,
           "historicalMaxOI": 450995,
           "historicalMaxDate": "2026-06-04",
           "dataStart": "2018-11-27",
-          "oiRatio": 0.7911418086675018,
+          "oiRatio": 0.7922682069646005,
           "alert": "normal"
         }
       },
@@ -2285,17 +2285,17 @@
         "marginPerLotLong": 3091.8,
         "marginPerLotShort": 3091.8,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 585619,
-        "latestPrice": 5122.0,
+        "openInterest": 587215,
+        "latestPrice": 5105.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 585619,
+          "currentOI": 587655,
           "historicalMaxOI": 785079,
           "historicalMaxDate": "2026-07-16",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.7459363962098082,
+          "oiRatio": 0.7485297657942704,
           "alert": "normal"
         }
       },
@@ -2310,17 +2310,17 @@
         "marginPerLotLong": 4704.0,
         "marginPerLotShort": 4704.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 89809,
-        "latestPrice": 13645.0,
+        "openInterest": 88644,
+        "latestPrice": 13590.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 89809,
+          "currentOI": 88730,
           "historicalMaxOI": 201245,
           "historicalMaxDate": "2025-10-16",
           "dataStart": "2019-09-25",
-          "oiRatio": 0.4462669879997019,
+          "oiRatio": 0.44090536410842507,
           "alert": "normal"
         }
       },
@@ -2335,17 +2335,17 @@
         "marginPerLotLong": 2062.9,
         "marginPerLotShort": 2062.9,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 952272,
-        "latestPrice": 5846.0,
+        "openInterest": 954107,
+        "latestPrice": 5942.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 952272,
+          "currentOI": 954858,
           "historicalMaxOI": 2784649,
           "historicalMaxDate": "2020-12-17",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.3419720043711075,
+          "oiRatio": 0.34290066719360324,
           "alert": "normal"
         }
       },
@@ -2360,17 +2360,17 @@
         "marginPerLotLong": 2961.6,
         "marginPerLotShort": 2961.6,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 244894,
-        "latestPrice": 1853.0,
+        "openInterest": 246229,
+        "latestPrice": 1852.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 244894,
+          "currentOI": 246334,
           "historicalMaxOI": 453910,
           "historicalMaxDate": "2023-06-12",
           "dataStart": "2019-08-09",
-          "oiRatio": 0.5395210504284991,
+          "oiRatio": 0.5426934854927188,
           "alert": "normal"
         }
       },
@@ -2385,17 +2385,17 @@
         "marginPerLotLong": 1862.7,
         "marginPerLotShort": 1862.7,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 1002488,
-        "latestPrice": 5332.0,
+        "openInterest": 1001484,
+        "latestPrice": 5331.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 1002488,
+          "currentOI": 1001426,
           "historicalMaxOI": 1462620,
           "historicalMaxDate": "2025-11-18",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.6854056419302348,
+          "oiRatio": 0.6846795476610467,
           "alert": "normal"
         }
       },
@@ -2410,7 +2410,7 @@
         "marginPerLotLong": 9594.0,
         "marginPerLotShort": 9594.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
         "openInterest": 0,
         "latestPrice": 3050.0,
@@ -2435,17 +2435,17 @@
         "marginPerLotLong": 5726.0,
         "marginPerLotShort": 5726.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 573898,
-        "latestPrice": 8165.0,
+        "openInterest": 574196,
+        "latestPrice": 8148.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 573898,
+          "currentOI": 574084,
           "historicalMaxOI": 839796,
           "historicalMaxDate": "2026-01-29",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.6833778679584089,
+          "oiRatio": 0.6835993503184107,
           "alert": "normal"
         }
       },
@@ -2460,7 +2460,7 @@
         "marginPerLotLong": 40070.0,
         "marginPerLotShort": 40070.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
         "openInterest": 0,
         "latestPrice": 921.0,
@@ -2485,17 +2485,17 @@
         "marginPerLotLong": 13244.0,
         "marginPerLotShort": 13244.0,
         "marginRateSource": "tqsdk.quote.margin",
-        "marginRateAsOf": "2026-12-31 08:41:22",
+        "marginRateAsOf": "2026-12-31 08:59:41",
         "unit": "吨",
-        "openInterest": 101636,
-        "latestPrice": 23705.0,
+        "openInterest": 101685,
+        "latestPrice": 23665.0,
         "isAnomaly": false,
         "oiAnalysis": {
-          "currentOI": 101636,
+          "currentOI": 101688,
           "historicalMaxOI": 189286,
           "historicalMaxDate": "2017-04-19",
           "dataStart": "2016-01-05",
-          "oiRatio": 0.5369440951787242,
+          "oiRatio": 0.5372188117451898,
           "alert": "normal"
         }
       }
@@ -4281,57 +4281,12 @@
         "open": 2124.0,
         "high": 2126.0,
         "low": 2115.0,
-        "close": 2118.0,
-        "volume": 323703,
-        "hold": 1647681
+        "close": 2117.0,
+        "volume": 360192,
+        "hold": 1652313
       }
     ],
     "min1": [
-      {
-        "datetime": "2026-12-24 21:00:00",
-        "open": 2131.0,
-        "high": 2139.0,
-        "low": 2130.0,
-        "close": 2137.0,
-        "volume": 67644,
-        "hold": 1716421
-      },
-      {
-        "datetime": "2026-12-24 21:01:00",
-        "open": 2137.0,
-        "high": 2140.0,
-        "low": 2135.0,
-        "close": 2137.0,
-        "volume": 29536,
-        "hold": 1715500
-      },
-      {
-        "datetime": "2026-12-24 21:02:00",
-        "open": 2137.0,
-        "high": 2137.0,
-        "low": 2133.0,
-        "close": 2134.0,
-        "volume": 13842,
-        "hold": 1714185
-      },
-      {
-        "datetime": "2026-12-24 21:03:00",
-        "open": 2134.0,
-        "high": 2135.0,
-        "low": 2133.0,
-        "close": 2133.0,
-        "volume": 7753,
-        "hold": 1714937
-      },
-      {
-        "datetime": "2026-12-24 21:04:00",
-        "open": 2133.0,
-        "high": 2134.0,
-        "low": 2132.0,
-        "close": 2133.0,
-        "volume": 3570,
-        "hold": 1715554
-      },
       {
         "datetime": "2026-12-24 21:05:00",
         "open": 2133.0,
@@ -17786,18 +17741,54 @@
         "close": 2118.0,
         "volume": 4996,
         "hold": 1647681
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 2117.0,
+        "high": 2117.0,
+        "low": 2115.0,
+        "close": 2116.0,
+        "volume": 14156,
+        "hold": 1650205
+      },
+      {
+        "datetime": "2026-12-31 09:01:00",
+        "open": 2116.0,
+        "high": 2117.0,
+        "low": 2115.0,
+        "close": 2117.0,
+        "volume": 5864,
+        "hold": 1651735
+      },
+      {
+        "datetime": "2026-12-31 09:02:00",
+        "open": 2117.0,
+        "high": 2117.0,
+        "low": 2115.0,
+        "close": 2116.0,
+        "volume": 8758,
+        "hold": 1653077
+      },
+      {
+        "datetime": "2026-12-31 09:03:00",
+        "open": 2116.0,
+        "high": 2118.0,
+        "low": 2115.0,
+        "close": 2117.0,
+        "volume": 4091,
+        "hold": 1652922
+      },
+      {
+        "datetime": "2026-12-31 09:04:00",
+        "open": 2117.0,
+        "high": 2118.0,
+        "low": 2116.0,
+        "close": 2117.0,
+        "volume": 3588,
+        "hold": 1652313
       }
     ],
     "min5": [
-      {
-        "datetime": "2026-12-01 10:45:00",
-        "open": 2166.0,
-        "high": 2168.0,
-        "low": 2166.0,
-        "close": 2167.0,
-        "volume": 989,
-        "hold": 870453
-      },
       {
         "datetime": "2026-12-01 10:50:00",
         "open": 2167.0,
@@ -31288,18 +31279,18 @@
         "close": 2118.0,
         "volume": 7544,
         "hold": 1647681
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 2117.0,
+        "high": 2118.0,
+        "low": 2115.0,
+        "close": 2117.0,
+        "volume": 36491,
+        "hold": 1652313
       }
     ],
     "min15": [
-      {
-        "datetime": "2026-09-22 09:30:00",
-        "open": 2235.0,
-        "high": 2237.0,
-        "low": 2234.0,
-        "close": 2236.0,
-        "volume": 2115,
-        "hold": 333249
-      },
       {
         "datetime": "2026-09-22 09:45:00",
         "open": 2236.0,
@@ -44790,18 +44781,18 @@
         "close": 2118.0,
         "volume": 17950,
         "hold": 1647681
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 2117.0,
+        "high": 2118.0,
+        "low": 2115.0,
+        "close": 2117.0,
+        "volume": 36489,
+        "hold": 1652313
       }
     ],
     "min30": [
-      {
-        "datetime": "2026-06-30 11:00:00",
-        "open": 2283.0,
-        "high": 2284.0,
-        "low": 2281.0,
-        "close": 2283.0,
-        "volume": 1674,
-        "hold": 170070
-      },
       {
         "datetime": "2026-06-30 13:30:00",
         "open": 2283.0,
@@ -58292,6 +58283,15 @@
         "close": 2118.0,
         "volume": 26753,
         "hold": 1647681
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 2117.0,
+        "high": 2118.0,
+        "low": 2115.0,
+        "close": 2117.0,
+        "volume": 36489,
+        "hold": 1652313
       }
     ],
     "min60": [
@@ -70633,6 +70633,15 @@
         "close": 2118.0,
         "volume": 59209,
         "hold": 1647681
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 2117.0,
+        "high": 2118.0,
+        "low": 2115.0,
+        "close": 2117.0,
+        "volume": 36489,
+        "hold": 1652313
       }
     ]
   },
@@ -72023,54 +72032,18 @@
         "close": 5020.0,
         "volume": 586535,
         "hold": 355555
+      },
+      {
+        "date": "2026-12-31",
+        "open": 5050.0,
+        "high": 5085.0,
+        "low": 5005.0,
+        "close": 5010.0,
+        "volume": 55470,
+        "hold": 361927
       }
     ],
     "min1": [
-      {
-        "datetime": "2026-12-22 10:30:00",
-        "open": 5245.0,
-        "high": 5245.0,
-        "low": 5235.0,
-        "close": 5235.0,
-        "volume": 3126,
-        "hold": 351521
-      },
-      {
-        "datetime": "2026-12-22 10:31:00",
-        "open": 5235.0,
-        "high": 5255.0,
-        "low": 5235.0,
-        "close": 5250.0,
-        "volume": 2168,
-        "hold": 351515
-      },
-      {
-        "datetime": "2026-12-22 10:32:00",
-        "open": 5250.0,
-        "high": 5255.0,
-        "low": 5240.0,
-        "close": 5240.0,
-        "volume": 2470,
-        "hold": 351725
-      },
-      {
-        "datetime": "2026-12-22 10:33:00",
-        "open": 5240.0,
-        "high": 5245.0,
-        "low": 5230.0,
-        "close": 5240.0,
-        "volume": 2612,
-        "hold": 352189
-      },
-      {
-        "datetime": "2026-12-22 10:34:00",
-        "open": 5240.0,
-        "high": 5245.0,
-        "low": 5235.0,
-        "close": 5240.0,
-        "volume": 1548,
-        "hold": 352198
-      },
       {
         "datetime": "2026-12-22 10:35:00",
         "open": 5240.0,
@@ -85525,18 +85498,54 @@
         "close": 5020.0,
         "volume": 11870,
         "hold": 355555
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 5050.0,
+        "high": 5085.0,
+        "low": 5015.0,
+        "close": 5025.0,
+        "volume": 28778,
+        "hold": 356355
+      },
+      {
+        "datetime": "2026-12-31 09:01:00",
+        "open": 5025.0,
+        "high": 5040.0,
+        "low": 5025.0,
+        "close": 5035.0,
+        "volume": 8171,
+        "hold": 358467
+      },
+      {
+        "datetime": "2026-12-31 09:02:00",
+        "open": 5035.0,
+        "high": 5035.0,
+        "low": 5010.0,
+        "close": 5025.0,
+        "volume": 8723,
+        "hold": 359739
+      },
+      {
+        "datetime": "2026-12-31 09:03:00",
+        "open": 5025.0,
+        "high": 5025.0,
+        "low": 5005.0,
+        "close": 5010.0,
+        "volume": 6387,
+        "hold": 360952
+      },
+      {
+        "datetime": "2026-12-31 09:04:00",
+        "open": 5010.0,
+        "high": 5015.0,
+        "low": 5005.0,
+        "close": 5010.0,
+        "volume": 2748,
+        "hold": 361639
       }
     ],
     "min5": [
-      {
-        "datetime": "2026-11-13 13:45:00",
-        "open": 6495.0,
-        "high": 6500.0,
-        "low": 6480.0,
-        "close": 6490.0,
-        "volume": 696,
-        "hold": 105431
-      },
       {
         "datetime": "2026-11-13 13:50:00",
         "open": 6490.0,
@@ -99027,18 +99036,18 @@
         "close": 5020.0,
         "volume": 27858,
         "hold": 355555
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 5050.0,
+        "high": 5085.0,
+        "low": 5005.0,
+        "close": 5010.0,
+        "volume": 55470,
+        "hold": 361927
       }
     ],
     "min15": [
-      {
-        "datetime": "2026-08-05 09:00:00",
-        "open": 8310.0,
-        "high": 8340.0,
-        "low": 8285.0,
-        "close": 8335.0,
-        "volume": 1200,
-        "hold": 20510
-      },
       {
         "datetime": "2026-08-05 09:15:00",
         "open": 8335.0,
@@ -112529,6 +112538,15 @@
         "close": 5020.0,
         "volume": 41726,
         "hold": 355555
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 5050.0,
+        "high": 5085.0,
+        "low": 5005.0,
+        "close": 5010.0,
+        "volume": 55470,
+        "hold": 361927
       }
     ],
     "min30": [
@@ -123619,6 +123637,15 @@
         "close": 5020.0,
         "volume": 99568,
         "hold": 355555
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 5050.0,
+        "high": 5085.0,
+        "low": 5005.0,
+        "close": 5010.0,
+        "volume": 55462,
+        "hold": 361920
       }
     ],
     "min60": [
@@ -130551,6 +130578,15 @@
         "close": 5020.0,
         "volume": 151266,
         "hold": 355555
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 5050.0,
+        "high": 5085.0,
+        "low": 5005.0,
+        "close": 5010.0,
+        "volume": 55474,
+        "hold": 361928
       }
     ]
   },
@@ -131965,57 +132001,12 @@
         "open": 3088.0,
         "high": 3088.0,
         "low": 3071.0,
-        "close": 3078.0,
-        "volume": 136114,
-        "hold": 1905918
+        "close": 3076.0,
+        "volume": 144879,
+        "hold": 1904433
       }
     ],
     "min1": [
-      {
-        "datetime": "2026-12-24 21:00:00",
-        "open": 3118.0,
-        "high": 3121.0,
-        "low": 3115.0,
-        "close": 3117.0,
-        "volume": 21616,
-        "hold": 1653525
-      },
-      {
-        "datetime": "2026-12-24 21:01:00",
-        "open": 3117.0,
-        "high": 3119.0,
-        "low": 3116.0,
-        "close": 3116.0,
-        "volume": 4766,
-        "hold": 1653774
-      },
-      {
-        "datetime": "2026-12-24 21:02:00",
-        "open": 3116.0,
-        "high": 3117.0,
-        "low": 3115.0,
-        "close": 3116.0,
-        "volume": 4945,
-        "hold": 1654612
-      },
-      {
-        "datetime": "2026-12-24 21:03:00",
-        "open": 3116.0,
-        "high": 3118.0,
-        "low": 3115.0,
-        "close": 3118.0,
-        "volume": 3087,
-        "hold": 1655533
-      },
-      {
-        "datetime": "2026-12-24 21:04:00",
-        "open": 3118.0,
-        "high": 3120.0,
-        "low": 3117.0,
-        "close": 3120.0,
-        "volume": 2788,
-        "hold": 1655673
-      },
       {
         "datetime": "2026-12-24 21:05:00",
         "open": 3120.0,
@@ -145470,18 +145461,54 @@
         "close": 3078.0,
         "volume": 1458,
         "hold": 1905918
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 3078.0,
+        "high": 3078.0,
+        "low": 3073.0,
+        "close": 3075.0,
+        "volume": 3439,
+        "hold": 1905482
+      },
+      {
+        "datetime": "2026-12-31 09:01:00",
+        "open": 3075.0,
+        "high": 3076.0,
+        "low": 3074.0,
+        "close": 3074.0,
+        "volume": 2134,
+        "hold": 1904747
+      },
+      {
+        "datetime": "2026-12-31 09:02:00",
+        "open": 3074.0,
+        "high": 3075.0,
+        "low": 3073.0,
+        "close": 3074.0,
+        "volume": 1334,
+        "hold": 1904932
+      },
+      {
+        "datetime": "2026-12-31 09:03:00",
+        "open": 3074.0,
+        "high": 3075.0,
+        "low": 3073.0,
+        "close": 3074.0,
+        "volume": 1471,
+        "hold": 1904598
+      },
+      {
+        "datetime": "2026-12-31 09:04:00",
+        "open": 3074.0,
+        "high": 3076.0,
+        "low": 3074.0,
+        "close": 3076.0,
+        "volume": 387,
+        "hold": 1904433
       }
     ],
     "min5": [
-      {
-        "datetime": "2026-12-01 10:45:00",
-        "open": 3194.0,
-        "high": 3194.0,
-        "low": 3192.0,
-        "close": 3194.0,
-        "volume": 3143,
-        "hold": 1052742
-      },
       {
         "datetime": "2026-12-01 10:50:00",
         "open": 3194.0,
@@ -158972,18 +158999,18 @@
         "close": 3078.0,
         "volume": 2526,
         "hold": 1905918
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 3078.0,
+        "high": 3078.0,
+        "low": 3073.0,
+        "close": 3076.0,
+        "volume": 8765,
+        "hold": 1904433
       }
     ],
     "min15": [
-      {
-        "datetime": "2026-09-22 09:30:00",
-        "open": 3327.0,
-        "high": 3327.0,
-        "low": 3324.0,
-        "close": 3324.0,
-        "volume": 140,
-        "hold": 20824
-      },
       {
         "datetime": "2026-09-22 09:45:00",
         "open": 3324.0,
@@ -172474,18 +172501,18 @@
         "close": 3078.0,
         "volume": 6099,
         "hold": 1905918
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 3078.0,
+        "high": 3078.0,
+        "low": 3073.0,
+        "close": 3076.0,
+        "volume": 8765,
+        "hold": 1904433
       }
     ],
     "min30": [
-      {
-        "datetime": "2026-06-30 11:00:00",
-        "open": 3336.0,
-        "high": 3336.0,
-        "low": 3335.0,
-        "close": 3335.0,
-        "volume": 9,
-        "hold": 2204
-      },
       {
         "datetime": "2026-06-30 13:30:00",
         "open": 3335.0,
@@ -185976,6 +186003,15 @@
         "close": 3078.0,
         "volume": 12096,
         "hold": 1905918
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 3078.0,
+        "high": 3078.0,
+        "low": 3073.0,
+        "close": 3076.0,
+        "volume": 8763,
+        "hold": 1904433
       }
     ],
     "min60": [
@@ -195770,6 +195806,15 @@
         "close": 3078.0,
         "volume": 24286,
         "hold": 1905918
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 3078.0,
+        "high": 3078.0,
+        "low": 3073.0,
+        "close": 3076.0,
+        "volume": 8765,
+        "hold": 1904433
       }
     ]
   },
@@ -197466,54 +197511,18 @@
         "close": 8425.0,
         "volume": 188799,
         "hold": 365803
+      },
+      {
+        "date": "2026-12-31",
+        "open": 8350.0,
+        "high": 8370.0,
+        "low": 8315.0,
+        "close": 8370.0,
+        "volume": 25329,
+        "hold": 365632
       }
     ],
     "min1": [
-      {
-        "datetime": "2026-12-22 10:30:00",
-        "open": 8770.0,
-        "high": 8770.0,
-        "low": 8755.0,
-        "close": 8760.0,
-        "volume": 1266,
-        "hold": 362679
-      },
-      {
-        "datetime": "2026-12-22 10:31:00",
-        "open": 8760.0,
-        "high": 8775.0,
-        "low": 8760.0,
-        "close": 8775.0,
-        "volume": 624,
-        "hold": 362756
-      },
-      {
-        "datetime": "2026-12-22 10:32:00",
-        "open": 8775.0,
-        "high": 8780.0,
-        "low": 8770.0,
-        "close": 8780.0,
-        "volume": 1253,
-        "hold": 362778
-      },
-      {
-        "datetime": "2026-12-22 10:33:00",
-        "open": 8780.0,
-        "high": 8790.0,
-        "low": 8780.0,
-        "close": 8790.0,
-        "volume": 1468,
-        "hold": 362626
-      },
-      {
-        "datetime": "2026-12-22 10:34:00",
-        "open": 8790.0,
-        "high": 8790.0,
-        "low": 8775.0,
-        "close": 8780.0,
-        "volume": 799,
-        "hold": 362609
-      },
       {
         "datetime": "2026-12-22 10:35:00",
         "open": 8780.0,
@@ -210968,18 +210977,54 @@
         "close": 8425.0,
         "volume": 4459,
         "hold": 365803
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 8350.0,
+        "high": 8370.0,
+        "low": 8315.0,
+        "close": 8345.0,
+        "volume": 11291,
+        "hold": 365868
+      },
+      {
+        "datetime": "2026-12-31 09:01:00",
+        "open": 8345.0,
+        "high": 8345.0,
+        "low": 8330.0,
+        "close": 8340.0,
+        "volume": 4289,
+        "hold": 365980
+      },
+      {
+        "datetime": "2026-12-31 09:02:00",
+        "open": 8340.0,
+        "high": 8350.0,
+        "low": 8330.0,
+        "close": 8350.0,
+        "volume": 3878,
+        "hold": 366198
+      },
+      {
+        "datetime": "2026-12-31 09:03:00",
+        "open": 8350.0,
+        "high": 8370.0,
+        "low": 8345.0,
+        "close": 8365.0,
+        "volume": 3509,
+        "hold": 365656
+      },
+      {
+        "datetime": "2026-12-31 09:04:00",
+        "open": 8365.0,
+        "high": 8370.0,
+        "low": 8355.0,
+        "close": 8370.0,
+        "volume": 2341,
+        "hold": 365645
       }
     ],
     "min5": [
-      {
-        "datetime": "2026-11-13 13:45:00",
-        "open": 9635.0,
-        "high": 9650.0,
-        "low": 9625.0,
-        "close": 9630.0,
-        "volume": 2506,
-        "hold": 156107
-      },
       {
         "datetime": "2026-11-13 13:50:00",
         "open": 9630.0,
@@ -224470,18 +224515,18 @@
         "close": 8425.0,
         "volume": 8414,
         "hold": 365803
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 8350.0,
+        "high": 8370.0,
+        "low": 8315.0,
+        "close": 8370.0,
+        "volume": 25337,
+        "hold": 365634
       }
     ],
     "min15": [
-      {
-        "datetime": "2026-08-05 09:00:00",
-        "open": 12250.0,
-        "high": 12275.0,
-        "low": 12190.0,
-        "close": 12255.0,
-        "volume": 2091,
-        "hold": 91314
-      },
       {
         "datetime": "2026-08-05 09:15:00",
         "open": 12255.0,
@@ -237972,18 +238017,18 @@
         "close": 8425.0,
         "volume": 16655,
         "hold": 365803
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 8350.0,
+        "high": 8370.0,
+        "low": 8315.0,
+        "close": 8370.0,
+        "volume": 25326,
+        "hold": 365635
       }
     ],
     "min30": [
-      {
-        "datetime": "2026-03-27 11:00:00",
-        "open": 13175.0,
-        "high": 13245.0,
-        "low": 13170.0,
-        "close": 13235.0,
-        "volume": 711,
-        "hold": 2775
-      },
       {
         "datetime": "2026-03-27 13:30:00",
         "open": 13235.0,
@@ -251474,6 +251519,15 @@
         "close": 8425.0,
         "volume": 28457,
         "hold": 365803
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 8350.0,
+        "high": 8370.0,
+        "low": 8315.0,
+        "close": 8370.0,
+        "volume": 25337,
+        "hold": 365634
       }
     ],
     "min60": [
@@ -259936,6 +259990,15 @@
         "close": 8425.0,
         "volume": 39224,
         "hold": 365803
+      },
+      {
+        "datetime": "2026-12-31 09:00:00",
+        "open": 8350.0,
+        "high": 8370.0,
+        "low": 8315.0,
+        "close": 8370.0,
+        "volume": 25326,
+        "hold": 365635
       }
     ]
   }
